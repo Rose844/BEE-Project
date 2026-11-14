@@ -1,0 +1,285 @@
+ <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Quiz Arena | Quiz</title>
+
+    <link rel="stylesheet" href="../style.css">
+
+    <style>
+        .quiz-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .quiz-label {
+            font-size: 11px;
+            color: #94a3b8;
+            letter-spacing: 1px;
+            margin: 0 0 5px;
+        }
+
+        .quiz-header h2 {
+            margin: 0;
+        }
+
+        .quiz-score-box {
+            text-align: center;
+            padding: 10px 20px;
+            border-radius: 12px;
+            background: rgba(139, 92, 246, .08);
+            border: 1px solid rgba(139, 92, 246, .18);
+        }
+
+        .quiz-score-box span {
+            display: block;
+            font-size: 10px;
+            color: #94a3b8;
+        }
+
+        .quiz-score-box strong {
+            font-size: 22px;
+            color: #67e8f9;
+        }
+
+        .question-card {
+            max-width: 850px;
+            margin: 30px auto;
+        }
+
+        .options {
+            display: grid;
+            gap: 14px;
+            margin-top: 25px;
+        }
+
+        .option {
+            width: 100%;
+            padding: 16px 18px;
+            text-align: left;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: .25s ease;
+        }
+
+        .option:disabled {
+            cursor: not-allowed;
+            opacity: .95;
+        }
+
+        .answer-message {
+            margin-top: 18px;
+            padding: 12px;
+            border-radius: 10px;
+            font-weight: 700;
+            text-align: center;
+            min-height: 20px;
+        }
+
+        .next-btn {
+            margin-top: 20px;
+            width: 100%;
+        }
+
+        .next-btn:disabled {
+            opacity: .45;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        @media (max-width: 600px) {
+            .quiz-header {
+                align-items: flex-start;
+                gap: 15px;
+            }
+
+            .quiz-header h2 {
+                font-size: 18px;
+            }
+
+            .quiz-score-box {
+                padding: 8px 14px;
+            }
+        }
+
+        .api-loading, .api-error {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 28px;
+            text-align: center;
+            border-radius: 14px;
+            background: rgba(15, 23, 42, .05);
+            border: 1px solid rgba(148, 163, 184, .2);
+        }
+
+        .api-loading p, .api-error p {
+            margin: 10px 0 0;
+            color: #64748b;
+        }
+
+        .api-spinner {
+            width: 34px;
+            height: 34px;
+            margin: 0 auto 10px;
+            border: 4px solid rgba(100, 116, 139, .2);
+            border-top-color: #6366f1;
+            border-radius: 50%;
+            animation: quizSpin .8s linear infinite;
+        }
+
+        @keyframes quizSpin {
+            to { transform: rotate(360deg); }
+        }
+
+        .secondary-api-btn {
+            display: block;
+            width: 100%;
+            margin-top: 10px;
+            padding: 12px 16px;
+            border-radius: 10px;
+            border: 1px solid rgba(100, 116, 139, .3);
+            background: transparent;
+            cursor: pointer;
+            font-weight: 700;
+        }
+
+        .api-credit {
+            text-align: center;
+            margin: 14px 0 0;
+            font-size: 11px;
+            color: #94a3b8;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <nav class="topbar">
+
+        <h1>
+            <span class="logo-dot"></span>
+            QUIZ ARENA
+        </h1>
+
+        <div class="user-area">
+
+            <div class="user-avatar" id="quizAvatar">
+                U
+            </div>
+
+            <span id="quizUsername">
+                User
+            </span>
+
+        </div>
+
+    </nav>
+
+
+    <main class="quiz-container">
+
+        <div class="quiz-header">
+
+            <div>
+
+                <p class="quiz-label">
+                    CURRENT QUIZ
+                </p>
+
+                <h2 id="questionTopic">
+                    QUIZ
+                </h2>
+
+            </div>
+
+            <div class="quiz-score-box">
+
+                <span>SCORE</span>
+
+                <strong id="liveScore">
+                    0
+                </strong>
+
+            </div>
+
+        </div>
+
+
+        <div class="quiz-info">
+
+            <div>
+                Question
+                <strong id="questionNumber">1</strong>
+                /
+                <span id="totalQuestions">6</span>
+            </div>
+
+            <div class="quiz-timer" id="timer">
+
+                ⏱️
+                <span id="time">00:00</span>
+
+            </div>
+
+        </div>
+
+
+        <div class="progress-container">
+
+            <div
+                class="progress-bar"
+                id="progressBar">
+            </div>
+
+        </div>
+
+
+        <div class="question-card">
+
+            <div class="question-number">
+                QUESTION
+            </div>
+
+            <h2 id="questionText">
+                Question will appear here
+            </h2>
+
+
+            <div
+                class="options"
+                id="options">
+            </div>
+
+
+            <div
+                id="answerMessage"
+                class="answer-message">
+            </div>
+
+
+            <button
+                class="next-btn"
+                id="nextButton"
+                disabled>
+
+                Next Question →
+
+            </button>
+
+        </div>
+
+        <p class="api-credit">Questions powered by Open Trivia DB.</p>
+
+    </main>
+    <script src="../js/common.js"></script>
+    <script src="../js/quiz.js"></script>
+
+</body>
+
+</html>

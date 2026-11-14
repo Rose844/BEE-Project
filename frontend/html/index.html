@@ -1,0 +1,242 @@
+ <!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Real-Time Leaderboard | Login</title>
+
+    <link rel="stylesheet" href="../style.css">
+
+</head>
+
+<body>
+
+    <main id="authPage">
+
+        <div class="auth-box">
+
+            <div class="auth-logo">
+                🏆
+            </div>
+
+            <h1> Real-Time Leaderboard </h1>
+
+            <p class="subtitle">
+                Challenge yourself. Compete. Climb the leaderboard.
+            </p>
+
+
+            <!-- ================= LOGIN ================= -->
+
+            <div id="loginSection">
+
+                <h2>Welcome Back</h2>
+
+                <p class="subtitle">
+                    Login to continue your competition.
+                </p>
+
+
+                <form id="loginForm">
+
+                    <input
+                        type="text"
+                        id="loginUsername"
+                        placeholder="Email or username"
+                        autocomplete="username"
+                        required
+                    >
+
+
+                    <!-- PASSWORD -->
+
+                    <div class="password-box">
+
+                        <input
+                            type="password"
+                            id="loginPassword"
+                            placeholder="Password"
+                            autocomplete="current-password"
+                            required
+                        >
+
+                        <button
+                            type="button"
+                            class="password-toggle"
+                            id="toggleLoginPassword"
+                        >
+                            👁️
+                        </button>
+
+                    </div>
+
+
+                    <p
+                        id="loginError"
+                        class="error"
+                    ></p>
+
+
+                    <button
+                        type="submit"
+                        class="auth-btn"
+                    >
+                        Login
+                    </button>
+
+                </form>
+
+
+                <p class="switch-text">
+
+                    New player?
+
+                    <button
+                        class="link-btn"
+                        id="showSignup"
+                        type="button"
+                    >
+                        Create Account
+                    </button>
+
+                </p>
+
+            </div>
+
+
+            <!-- ================= SIGNUP ================= -->
+
+            <div
+                id="signupSection"
+                class="hidden"
+            >
+
+                <h2>Create Account</h2>
+
+                <p class="subtitle">
+                    Join the competition and start earning points.
+                </p>
+
+
+                <form id="signupForm">
+
+
+                    <!-- USERNAME -->
+
+                    <input
+                        type="text"
+                        id="signupUsername"
+                        placeholder="Choose username"
+                        autocomplete="username"
+                        required
+                    >
+
+
+                    <!-- EMAIL -->
+
+                    <input
+                        type="email"
+                        id="signupEmail"
+                        placeholder="Email address"
+                        autocomplete="email"
+                        required
+                    >
+
+
+                    <!-- PASSWORD -->
+
+                    <div class="password-box">
+
+                        <input
+                            type="password"
+                            id="signupPassword"
+                            placeholder="Create password"
+                            autocomplete="new-password"
+                            required
+                        >
+
+                        <button
+                            type="button"
+                            class="password-toggle"
+                            id="toggleSignupPassword"
+                        >
+                            👁️
+                        </button>
+
+                    </div>
+
+
+                    <!-- CONFIRM PASSWORD -->
+
+                    <div class="password-box">
+
+                        <input
+                            type="password"
+                            id="confirmPassword"
+                            placeholder="Confirm password"
+                            autocomplete="new-password"
+                            required
+                        >
+
+                        <button
+                            type="button"
+                            class="password-toggle"
+                            id="toggleConfirmPassword"
+                        >
+                            👁️
+                        </button>
+
+                    </div>
+
+
+                    <p
+                        id="signupError"
+                        class="error"
+                    ></p>
+
+
+                    <button
+                        type="submit"
+                        class="auth-btn"
+                    >
+                        Create Account
+                    </button>
+
+                </form>
+
+
+                <p class="switch-text">
+
+                    Already have an account?
+
+                    <button
+                        class="link-btn"
+                        id="showLogin"
+                        type="button"
+                    >
+                        Login
+                    </button>
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </main>
+    <script src="../js/common.js"></script>
+
+    <!-- AUTH AFTER DATA -->
+
+    <script src="../js/auth.js"></script>
+
+</body>
+
+</html>

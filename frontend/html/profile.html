@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Quiz Arena | Profile</title>
+
+    <link rel="stylesheet" href="../style.css">
+
+</head>
+
+<body>
+
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="topbar">
+
+        <h1>
+            <span class="logo-dot"></span>
+            Real-Time Leaderboard
+        </h1>
+
+
+        <div class="nav-links">
+
+            <button data-goto="dashboard.html">
+                🏠 Home
+            </button>
+
+            <button data-goto="dashboard.html">
+                📚 Library
+            </button>
+
+            <button data-goto="leaderboard.html">
+                🏆 Leaderboard
+            </button>
+
+            <button data-goto="players.html">
+                👥 Players
+            </button>
+
+            <button class="active">
+                👤 Profile
+            </button>
+
+            <button data-goto="settings.html">
+                ⚙️ Settings
+            </button>
+
+        </div>
+
+
+        <div class="user-area">
+
+            <div
+                class="user-avatar"
+                id="navAvatar"
+            >
+                U
+            </div>
+
+            <span id="navUsername">
+                User
+            </span>
+
+        </div>
+
+    </nav>
+
+
+
+    <!-- ================= MAIN ================= -->
+
+    <main class="container">
+
+
+        <!-- PROFILE HEADER -->
+
+        <section class="profile-main-card">
+
+
+            <div class="profile-main-left">
+
+
+                <div
+                    class="profile-big-avatar"
+                    id="profileAvatar"
+                >
+                    U
+                </div>
+
+
+                <div>
+
+                    <div class="profile-name-row">
+
+                        <h2 id="profileName">
+                            Player
+                        </h2>
+
+                        <span
+                            class="you-badge"
+                            id="youBadge"
+                        >
+                            YOU
+                        </span>
+
+                    </div>
+
+
+                    <p id="profileDescription">
+                        Quiz Arena competitor
+                    </p>
+
+
+                    <p class="profile-rank-text">
+
+                        🏆 Global Rank:
+
+                        <strong id="profileRank">
+                            #-
+                        </strong>
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <button
+                class="secondary-btn"
+                data-goto="players.html"
+            >
+
+                ← Back to Players
+
+            </button>
+
+
+        </section>
+
+
+
+        <!-- ================= PERFORMANCE ================= -->
+
+        <div class="section-header">
+
+            <div>
+
+                <h2>
+                    Performance Overview
+                </h2>
+
+                <p>
+                    Track your quiz performance.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="profile-performance-grid">
+
+
+            <div class="performance-card">
+
+                <span>
+                    🏆
+                </span>
+
+                <p>
+                    Total Score
+                </p>
+
+                <strong id="totalScore">
+                    0
+                </strong>
+
+            </div>
+
+
+            <div class="performance-card">
+
+                <span>
+                    🎯
+                </span>
+
+                <p>
+                    Accuracy
+                </p>
+
+                <strong id="accuracy">
+                    0%
+                </strong>
+
+            </div>
+
+
+            <div class="performance-card">
+
+                <span>
+                    📝
+                </span>
+
+                <p>
+                    Quizzes Played
+                </p>
+
+                <strong id="quizCount">
+                    0
+                </strong>
+
+            </div>
+
+
+            <div class="performance-card">
+
+                <span>
+                    ⏱️
+                </span>
+
+                <p>
+                    Total Time
+                </p>
+
+                <strong id="totalTime">
+                    0m
+                </strong>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ================= QUIZ HISTORY ================= -->
+
+        <div class="section-header" data-history-section>
+
+            <div>
+
+                <h2>
+                    📋 Quiz History
+                </h2>
+
+                <p>
+                    Previous quiz attempts and results.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="history-card" data-history-section>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>
+                            Topic
+                        </th>
+
+                        <th>
+                            Score
+                        </th>
+
+                        <th>
+                            Correct
+                        </th>
+
+                        <th>
+                            Accuracy
+                        </th>
+
+                        <th>
+                            Time
+                        </th>
+
+                        <th>
+                            Date
+                        </th>
+
+                    </tr>
+
+                </thead>
+
+
+                <tbody id="historyBody">
+
+                </tbody>
+
+            </table>
+
+
+            <div
+                id="noHistory"
+                class="no-history hidden"
+            >
+
+                <div>
+                    📚
+                </div>
+
+                <h3>
+                    No quiz history yet
+                </h3>
+
+                <p>
+                    Complete your first quiz to see your results here.
+                </p>
+
+
+                <button
+                    class="next-btn"
+                    data-goto="dashboard.html"
+                >
+
+                    Start a Quiz →
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ================= PERFORMANCE MESSAGE ================= -->
+
+        <div
+            class="performance-message"
+            id="performanceMessage"
+        >
+
+        </div>
+
+
+    </main>
+
+
+    <script src="../js/common.js"></script>
+    <script src="../js/profile.js"></script>
+
+</body>
+
+</html>

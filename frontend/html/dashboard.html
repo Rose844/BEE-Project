@@ -1,0 +1,670 @@
+ <!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Real-Time Leaderboard | Dashboard</title>
+
+    <link rel="stylesheet" href="../style.css">
+
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="dashboard-nav">
+
+        <div class="brand">
+            <span class="brand-icon">🏆</span>
+            <span> Real-Time Leaderboard </span>
+        </div>
+
+        <div class="nav-links">
+
+            <a href="dashboard.html" class="active">
+                🏠 Dashboard
+            </a>
+
+            <a href="leaderboard.html">
+                🏆 Leaderboard
+            </a>
+
+            <a href="players.html">
+                👥 Players
+            </a>
+
+            <a href="about.html">
+                ℹ️ About
+            </a>
+
+            <a href="settings.html">
+                ⚙️ Settings
+            </a>
+
+        </div>
+
+        <div class="nav-user">
+
+            <div class="nav-avatar" id="navAvatar">
+                U
+            </div>
+
+            <span id="navUsername">
+                User
+            </span>
+
+            <button
+                id="logoutBtn"
+                class="logout-btn"
+                title="Logout"
+            >
+                ↪
+            </button>
+
+        </div>
+
+    </nav>
+
+
+    <!-- ================= MAIN ================= -->
+
+    <main class="dashboard-container">
+
+
+        <!-- ================= HERO ================= -->
+
+        <section class="dashboard-hero">
+
+            <div class="hero-content">
+
+                <p class="hero-small">
+                    🎮 PLAYER DASHBOARD
+                </p>
+
+                <h1>
+                    Welcome back,
+                    <span id="welcomeUsername">
+                        Player
+                    </span> 👋
+                </h1>
+
+                <p>
+                    Ready to test your knowledge and
+                    climb the leaderboard?
+                </p>
+
+                <button
+                    class="hero-btn"
+                    id="quickStartBtn"
+                >
+                    ⚡ Quick Start
+                </button>
+
+            </div>
+
+
+            <div class="hero-trophy">
+                🏆
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= STATS ================= -->
+
+        <section class="stats-section">
+
+            <div class="stat-box">
+
+                <div class="stat-icon score-icon">
+                    ⭐
+                </div>
+
+                <div>
+
+                    <p class="stat-label">
+                        TOTAL SCORE
+                    </p>
+
+                    <h2 id="scoreValue">
+                        0
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="stat-box">
+
+                <div class="stat-icon rank-icon">
+                    🏆
+                </div>
+
+                <div>
+
+                    <p class="stat-label">
+                        GLOBAL RANK
+                    </p>
+
+                    <h2 id="rankValue">
+                        #-
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="stat-box">
+
+                <div class="stat-icon quiz-icon">
+                    🎯
+                </div>
+
+                <div>
+
+                    <p class="stat-label">
+                        QUIZZES PLAYED
+                    </p>
+
+                    <h2 id="quizValue">
+                        0
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="stat-box">
+
+                <div class="stat-icon time-icon">
+                    ⏱️
+                </div>
+
+                <div>
+
+                    <p class="stat-label">
+                        TOTAL TIME
+                    </p>
+
+                    <h2 id="timeValue">
+                        0m
+                    </h2>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= QUIZ SECTION ================= -->
+
+        <section class="quiz-section">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <p class="section-tag">
+                        CHOOSE YOUR CHALLENGE
+                    </p>
+
+                    <h2>
+                        Explore Quizzes
+                    </h2>
+
+                </div>
+
+                <span class="quiz-count">
+                    6 Topics
+                </span>
+
+            </div>
+
+
+            <div class="quiz-grid">
+
+
+                <!-- JAVASCRIPT -->
+
+                <div class="quiz-card">
+
+                    <div class="quiz-card-top">
+
+                        <div class="quiz-icon-box js-bg">
+                            JS
+                        </div>
+
+                        <span class="difficulty medium">
+                            MEDIUM
+                        </span>
+
+                    </div>
+
+                    <h3>
+                        JavaScript
+                    </h3>
+
+                    <p>
+                        Variables, functions, arrays,
+                        objects, DOM and more.
+                    </p>
+
+                    <div class="quiz-info">
+
+                        <span>
+                            📝 10 Questions
+                        </span>
+
+                        <span>
+                            ⏱️ 5 min
+                        </span>
+
+                    </div>
+
+                    <button
+                        class="start-btn"
+                        data-topic="JavaScript"
+                    >
+                        Start Quiz →
+                    </button>
+
+                </div>
+
+
+
+                <!-- JAVA -->
+
+                <div class="quiz-card">
+
+                    <div class="quiz-card-top">
+
+                        <div class="quiz-icon-box java-bg">
+                            ☕
+                        </div>
+
+                        <span class="difficulty hard">
+                            HARD
+                        </span>
+
+                    </div>
+
+                    <h3>
+                        Java
+                    </h3>
+
+                    <p>
+                        OOP, classes, inheritance,
+                        interfaces and exceptions.
+                    </p>
+
+                    <div class="quiz-info">
+
+                        <span>
+                            📝 10 Questions
+                        </span>
+
+                        <span>
+                            ⏱️ 6 min
+                        </span>
+
+                    </div>
+
+                    <button
+                        class="start-btn"
+                        data-topic="Java"
+                    >
+                        Start Quiz →
+                    </button>
+
+                </div>
+
+
+
+                <!-- AI -->
+
+                <div class="quiz-card">
+
+                    <div class="quiz-card-top">
+
+                        <div class="quiz-icon-box ai-bg">
+                            🤖
+                        </div>
+
+                        <span class="difficulty hard">
+                            HARD
+                        </span>
+
+                    </div>
+
+                    <h3>
+                        AI & Machine Learning
+                    </h3>
+
+                    <p>
+                        Machine learning, neural networks
+                        and artificial intelligence.
+                    </p>
+
+                    <div class="quiz-info">
+
+                        <span>
+                            📝 10 Questions
+                        </span>
+
+                        <span>
+                            ⏱️ 6 min
+                        </span>
+
+                    </div>
+
+                    <button
+                        class="start-btn"
+                        data-topic="AI & ML"
+                    >
+                        Start Quiz →
+                    </button>
+
+                </div>
+
+
+
+                <!-- WEB -->
+
+                <div class="quiz-card">
+
+                    <div class="quiz-card-top">
+
+                        <div class="quiz-icon-box web-bg">
+                            🌐
+                        </div>
+
+                        <span class="difficulty easy">
+                            EASY
+                        </span>
+
+                    </div>
+
+                    <h3>
+                        Web Development
+                    </h3>
+
+                    <p>
+                        HTML, CSS, JavaScript and
+                        modern web concepts.
+                    </p>
+
+                    <div class="quiz-info">
+
+                        <span>
+                            📝 10 Questions
+                        </span>
+
+                        <span>
+                            ⏱️ 5 min
+                        </span>
+
+                    </div>
+
+                    <button
+                        class="start-btn"
+                        data-topic="Web Development"
+                    >
+                        Start Quiz →
+                    </button>
+
+                </div>
+
+
+
+                <!-- DSA -->
+
+                <div class="quiz-card">
+
+                    <div class="quiz-card-top">
+
+                        <div class="quiz-icon-box dsa-bg">
+                            🧠
+                        </div>
+
+                        <span class="difficulty hard">
+                            HARD
+                        </span>
+
+                    </div>
+
+                    <h3>
+                        Data Structures
+                    </h3>
+
+                    <p>
+                        Arrays, linked lists, stacks,
+                        queues and algorithms.
+                    </p>
+
+                    <div class="quiz-info">
+
+                        <span>
+                            📝 10 Questions
+                        </span>
+
+                        <span>
+                            ⏱️ 7 min
+                        </span>
+
+                    </div>
+
+                    <button
+                        class="start-btn"
+                        data-topic="Data Structures"
+                    >
+                        Start Quiz →
+                    </button>
+
+                </div>
+
+
+
+                <!-- CYBER -->
+
+                <div class="quiz-card">
+
+                    <div class="quiz-card-top">
+
+                        <div class="quiz-icon-box cyber-bg">
+                            🔐
+                        </div>
+
+                        <span class="difficulty medium">
+                            MEDIUM
+                        </span>
+
+                    </div>
+
+                    <h3>
+                        Cyber Security
+                    </h3>
+
+                    <p>
+                        Networks, attacks, security
+                        and cyber awareness.
+                    </p>
+
+                    <div class="quiz-info">
+
+                        <span>
+                            📝 10 Questions
+                        </span>
+
+                        <span>
+                            ⏱️ 6 min
+                        </span>
+
+                    </div>
+
+                    <button
+                        class="start-btn"
+                        data-topic="Cyber Security"
+                    >
+                        Start Quiz →
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= BOTTOM SECTION ================= -->
+
+        <section class="dashboard-bottom">
+
+
+            <!-- TOP PLAYERS -->
+
+            <div class="dashboard-panel">
+
+                <div class="panel-header">
+
+                    <div>
+
+                        <p class="section-tag">
+                            LEADERBOARD
+                        </p>
+
+                        <h2>
+                            Top Players
+                        </h2>
+
+                    </div>
+
+                    <a href="leaderboard.html">
+                        View All →
+                    </a>
+
+                </div>
+
+
+                <div id="topPlayersList">
+
+                    <!-- JS WILL LOAD PLAYERS -->
+
+                </div>
+
+            </div>
+
+
+
+            <!-- PERFORMANCE -->
+
+            <div class="dashboard-panel">
+
+                <div class="panel-header">
+
+                    <div>
+
+                        <p class="section-tag">
+                            YOUR PERFORMANCE
+                        </p>
+
+                        <h2>
+                            Statistics
+                        </h2>
+
+                    </div>
+
+                </div>
+
+
+                <div class="performance-box">
+
+                    <div class="performance-row">
+
+                        <span>
+                            Correct Answers
+                        </span>
+
+                        <strong id="correctValue">
+                            0
+                        </strong>
+
+                    </div>
+
+
+                    <div class="progress-bar">
+
+                        <div
+                            id="correctProgress"
+                            class="progress-fill"
+                        ></div>
+
+                    </div>
+
+
+                    <div class="performance-row">
+
+                        <span>
+                            Accuracy
+                        </span>
+
+                        <strong id="accuracyValue">
+                            0%
+                        </strong>
+
+                    </div>
+
+
+                    <div class="performance-row">
+
+                        <span>
+                            Average Time
+                        </span>
+
+                        <strong id="averageTimeValue">
+                            0 sec
+                        </strong>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= FOOTER ================= -->
+
+        <footer class="dashboard-footer">
+
+            <span>
+                🏆 Quiz Arena
+            </span>
+
+            <span>
+                Compete • Learn • Climb
+            </span>
+
+        </footer>
+
+    </main>
+
+
+    <script src="../js/common.js"></script>
+    <script src="../js/dashboard.js"></script>
+
+</body>
+
+</html>

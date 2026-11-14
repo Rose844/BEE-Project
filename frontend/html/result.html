@@ -1,0 +1,230 @@
+ <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Quiz Arena | Result</title>
+
+    <link rel="stylesheet" href="../style.css">
+
+    <style>
+        .result-container {
+            max-width: 850px;
+            margin: 45px auto;
+            padding: 20px;
+        }
+
+        .result-card {
+            text-align: center;
+            padding: 40px 30px;
+            border-radius: 20px;
+            background: rgba(15, 23, 42, .78);
+            border: 1px solid rgba(255,255,255,.08);
+            box-shadow: 0 20px 60px rgba(0,0,0,.3);
+        }
+
+        .result-icon {
+            font-size: 55px;
+            margin-bottom: 10px;
+        }
+
+        .result-card h1 {
+            margin: 5px 0;
+            font-size: 32px;
+        }
+
+        .result-subtitle {
+            color: #94a3b8;
+            margin-bottom: 30px;
+        }
+
+        .final-score {
+            font-size: 55px;
+            font-weight: 900;
+            color: #67e8f9;
+            margin: 10px;
+        }
+
+        .result-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin: 30px 0;
+        }
+
+        .result-stat {
+            padding: 20px;
+            border-radius: 14px;
+            background: rgba(139,92,246,.08);
+            border: 1px solid rgba(139,92,246,.12);
+        }
+
+        .result-stat span {
+            display: block;
+            color: #94a3b8;
+            font-size: 11px;
+            margin-bottom: 7px;
+        }
+
+        .result-stat strong {
+            font-size: 20px;
+            color: #f8fafc;
+        }
+
+        .result-actions {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            margin-top: 25px;
+        }
+
+        .result-actions button {
+            padding: 13px 22px;
+        }
+
+        .secondary-btn {
+            background: rgba(255,255,255,.06) !important;
+            border: 1px solid rgba(255,255,255,.1) !important;
+        }
+
+        @media(max-width:600px) {
+
+            .result-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .result-card {
+                padding: 30px 18px;
+            }
+
+            .final-score {
+                font-size: 45px;
+            }
+
+            .result-actions {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="topbar">
+
+        <h1>
+            <span class="logo-dot"></span>
+            QUIZ ARENA
+        </h1>
+
+        <div class="user-area">
+
+            <div class="user-avatar" id="resultAvatar">
+                U
+            </div>
+
+            <span id="resultUsername">
+                User
+            </span>
+
+        </div>
+
+    </nav>
+
+
+    <main class="result-container">
+
+        <div class="result-card">
+
+            <div class="result-icon">
+                🏆
+            </div>
+
+            <h1>Quiz Completed!</h1>
+
+            <p class="result-subtitle">
+                Great job! Here is your performance.
+            </p>
+
+
+            <div id="topicName">
+                QUIZ
+            </div>
+
+
+            <div class="final-score">
+                <span id="finalScore">0</span>
+                pts
+            </div>
+
+
+            <div class="result-grid">
+
+                <div class="result-stat">
+
+                    <span>Correct Answers</span>
+
+                    <strong id="correctAnswers">
+                        0/0
+                    </strong>
+
+                </div>
+
+
+                <div class="result-stat">
+
+                    <span>Time Taken</span>
+
+                    <strong id="timeTaken">
+                        00:00
+                    </strong>
+
+                </div>
+
+
+                <div class="result-stat">
+
+                    <span>Accuracy</span>
+
+                    <strong id="accuracy">
+                        0%
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <div class="result-actions">
+
+                <button id="retryBtn">
+                    🔄 Try Again
+                </button>
+
+                <button
+                    id="leaderboardBtn"
+                    class="secondary-btn">
+                    🏆 Leaderboard
+                </button>
+
+                <button
+                    id="dashboardBtn"
+                    class="secondary-btn">
+                    🏠 Dashboard
+                </button>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <script src="../js/common.js"></script>
+    <script src="../js/result.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real-Time Leaderboard | Admin</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <nav class="dashboard-nav">
+        <div class="brand">🏆 Real-Time Leaderboard</div>
+
+        <div class="nav-links">
+            <a href="dashboard.html">Dashboard</a>
+            <a href="leaderboard.html">Leaderboard</a>
+            <a href="players.html">Players</a>
+            <a href="about.html">About</a>
+            <a href="settings.html">Settings</a>
+        </div>
+
+        <div class="nav-user">
+            <div class="nav-avatar" id="navAvatar">U</div>
+            <span id="navUsername">Admin</span>
+            <button id="logoutBtn" class="logout-btn">Logout</button>
+        </div>
+    </nav>
+
+    <main class="players-page">
+
+        <section class="players-hero">
+            <div>
+                <span class="small-title">ADMINISTRATION</span>
+                <h1>Admin <span>Panel</span></h1>
+                <p>Manage users and review every quiz attempt. Access is enforced by the server.</p>
+            </div>
+        </section>
+
+        <section class="player-stats" id="adminStats"></section>
+
+        <h2 style="margin:30px 0 12px">Registered Users</h2>
+        <div class="admin-table-wrap">
+            <table class="admin-table">
+                <thead>
+                    <tr><th>User</th><th>Email</th><th>Role</th><th>Score</th><th>Quizzes</th><th>Joined</th><th></th></tr>
+                </thead>
+                <tbody id="usersBody"></tbody>
+            </table>
+        </div>
+
+        <h2 style="margin:30px 0 12px">All Quiz Attempts</h2>
+        <div class="admin-table-wrap">
+            <table class="admin-table">
+                <thead>
+                    <tr><th>Player</th><th>Topic</th><th>Score</th><th>Correct</th><th>Time</th><th>Date</th></tr>
+                </thead>
+                <tbody id="attemptsBody"></tbody>
+            </table>
+        </div>
+
+    </main>
+
+    <script src="../js/common.js"></script>
+    <script src="../js/admin.js"></script>
+</body>
+</html>
