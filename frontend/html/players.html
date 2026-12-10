@@ -1,0 +1,377 @@
+ <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Real-Time Leaderboard | Leaderboard</title>
+
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="dashboard-nav">
+
+        <div class="brand">
+            🏆 Real-Time Leaderboard
+        </div>
+
+        <div class="nav-links">
+
+            <a href="dashboard.html">Dashboard</a>
+            <a href="leaderboard.html">Leaderboard</a>
+            <a href="players.html" class="active">Players</a>
+            <a href="about.html">About</a>
+            <a href="settings.html">Settings</a>
+
+        </div>
+
+        <div class="nav-user">
+
+            <div class="nav-avatar" id="navAvatar">U</div>
+
+            <span id="navUsername">Player</span>
+
+            <button id="logoutBtn" class="logout-btn">
+                Logout
+            </button>
+
+        </div>
+
+    </nav>
+
+
+    <!-- MAIN -->
+
+    <main class="players-page">
+
+        <!-- HEADER -->
+
+        <section class="players-hero">
+
+            <div>
+
+                <span class="small-title">
+                    QUIZ ARENA COMMUNITY
+                </span>
+
+                <h1>
+                    Meet the <span>Players</span>
+                </h1>
+
+                <p>
+                    Discover competitors, track performance
+                    and explore the Quiz Arena community.
+                </p>
+
+            </div>
+
+            <div class="online-status">
+
+                <span class="online-dot"></span>
+
+                <span id="onlineCount">
+                    0 Players Active
+                </span>
+
+            </div>
+
+        </section>
+
+
+        <!-- TOP PLAYERS -->
+
+        <section class="top-players">
+
+            <div class="section-heading">
+
+                <div>
+                    <span>TOP PERFORMERS</span>
+                    <h2>Elite Players</h2>
+                </div>
+
+            </div>
+
+
+            <div
+                class="top-player-grid"
+                id="topPlayerGrid">
+            </div>
+
+        </section>
+
+
+        <!-- STATS -->
+
+        <section class="player-stats">
+
+            <div class="player-stat-card">
+
+                <div class="stat-icon">
+                    👥
+                </div>
+
+                <div>
+                    <small>Total Players</small>
+                    <strong id="totalPlayers">0</strong>
+                </div>
+
+            </div>
+
+
+            <div class="player-stat-card">
+
+                <div class="stat-icon">
+                    🏆
+                </div>
+
+                <div>
+                    <small>Highest Score</small>
+                    <strong id="highestScore">0</strong>
+                </div>
+
+            </div>
+
+
+            <div class="player-stat-card">
+
+                <div class="stat-icon">
+                    🎯
+                </div>
+
+                <div>
+                    <small>Best Accuracy</small>
+                    <strong id="bestAccuracy">0%</strong>
+                </div>
+
+            </div>
+
+
+            <div class="player-stat-card">
+
+                <div class="stat-icon">
+                    ⚡
+                </div>
+
+                <div>
+                    <small>Active Players</small>
+                    <strong id="activePlayers">0</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SEARCH -->
+
+        <section class="player-tools">
+
+            <div class="player-search">
+
+                🔍
+
+                <input
+                    type="text"
+                    id="playerSearch"
+                    placeholder="Search player..."
+                >
+
+            </div>
+
+
+            <select id="playerFilter">
+
+                <option value="all">
+                    All Players
+                </option>
+
+                <option value="elite">
+                    🔥 Elite
+                </option>
+
+                <option value="rising">
+                    ⚡ Rising
+                </option>
+
+                <option value="active">
+                    🎯 Active
+                </option>
+
+            </select>
+
+
+            <select id="playerSort">
+
+                <option value="score">
+                    Highest Score
+                </option>
+
+                <option value="accuracy">
+                    Best Accuracy
+                </option>
+
+                <option value="quizzes">
+                    Most Quizzes
+                </option>
+
+                <option value="time">
+                    Fastest Time
+                </option>
+
+                <option value="name">
+                    Name A-Z
+                </option>
+
+            </select>
+
+        </section>
+
+
+        <!-- ALL PLAYERS -->
+
+        <section class="all-players">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span>PLAYER DIRECTORY</span>
+
+                    <h2>All Players</h2>
+
+                </div>
+
+                <p id="playerCount">
+                    0 players
+                </p>
+
+            </div>
+
+
+            <div
+                class="players-grid"
+                id="playersGrid">
+            </div>
+
+
+            <div
+                id="noPlayers"
+                class="no-players hidden">
+
+                🔎
+
+                <h3>
+                    No players found
+                </h3>
+
+                <p>
+                    Try another search.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- PROFILE MODAL -->
+
+    <div
+        id="profileModal"
+        class="profile-modal hidden">
+
+        <div class="profile-box">
+
+            <button
+                id="closeProfile"
+                class="close-profile">
+                ×
+            </button>
+
+
+            <div
+                id="profileAvatar"
+                class="large-avatar">
+                U
+            </div>
+
+
+            <h2 id="profileName">
+                Player
+            </h2>
+
+
+            <span
+                id="profileLevel"
+                class="profile-level">
+                🎯 Active
+            </span>
+
+
+            <p id="profileRank">
+                Global Rank #1
+            </p>
+
+
+            <div class="profile-stats">
+
+                <div>
+                    <small>Score</small>
+                    <strong id="profileScore">0</strong>
+                </div>
+
+                <div>
+                    <small>Accuracy</small>
+                    <strong id="profileAccuracy">0%</strong>
+                </div>
+
+                <div>
+                    <small>Quizzes</small>
+                    <strong id="profileQuizzes">0</strong>
+                </div>
+
+                <div>
+                    <small>Total Time</small>
+                    <strong id="profileTime">0s</strong>
+                </div>
+
+            </div>
+
+
+            <div class="performance">
+
+                <div>
+
+                    <span>
+                        Performance
+                    </span>
+
+                    <strong id="performanceValue">
+                        0%
+                    </strong>
+
+                </div>
+
+                <div class="performance-track">
+
+                    <div
+                        id="performanceBar">
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+    <script src="../js/common.js"></script>
+    <script src="../js/players.js"></script>
+
+</body>
+
+</html>

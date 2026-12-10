@@ -1,0 +1,374 @@
+ {
+    "JavaScript": [
+        {
+            "question": "Which keyword is used to declare a constant in JavaScript?",
+            "options": [
+                "var",
+                "let",
+                "const",
+                "static"
+            ],
+            "answer": 2
+        },
+        {
+            "question": "Which method adds an element to the end of an array?",
+            "options": [
+                "push()",
+                "pop()",
+                "shift()",
+                "unshift()"
+            ],
+            "answer": 0
+        },
+        {
+            "question": "Which method creates a new array by applying a function to every element?",
+            "options": [
+                "filter()",
+                "map()",
+                "reduce()",
+                "sort()"
+            ],
+            "answer": 1
+        },
+        {
+            "question": "What does typeof null return?",
+            "options": [
+                "null",
+                "object",
+                "undefined",
+                "string"
+            ],
+            "answer": 1
+        },
+        {
+            "question": "Which method is used to select an element by its ID?",
+            "options": [
+                "querySelectorAll()",
+                "getElementById()",
+                "getElements()",
+                "selectId()"
+            ],
+            "answer": 1
+        },
+        {
+            "question": "Which keyword is used with async functions?",
+            "options": [
+                "wait",
+                "await",
+                "pause",
+                "hold"
+            ],
+            "answer": 1
+        },
+        {
+            "question": "Which API is used to make HTTP requests in modern JavaScript?",
+            "options": [
+                "Fetch API",
+                "DOM API",
+                "Storage API",
+                "Event API"
+            ],
+            "answer": 0
+        },
+        {
+            "question": "Which storage keeps data even after the browser is closed?",
+            "options": [
+                "sessionStorage",
+                "localStorage",
+                "temporaryStorage",
+                "memoryStorage"
+            ],
+            "answer": 1
+        },
+        {
+            "question": "Which method removes the last element of an array?",
+            "options": [
+                "shift()",
+                "slice()",
+                "pop()",
+                "splice()"
+            ],
+            "answer": 2
+        },
+        {
+            "question": "Which method filters elements based on a condition?",
+            "options": [
+                "map()",
+                "filter()",
+                "reduce()",
+                "forEach()"
+            ],
+            "answer": 1
+        }
+    ],
+
+
+    "HTML": [
+        {
+            "question": "What does HTML stand for?",
+            "options": [
+                "Hyper Text Markup Language",
+                "High Text Machine Language",
+                "Hyperlink Text Mark Language",
+                "Home Tool Markup Language"
+            ],
+            "answer": 0
+        },
+        {
+            "question": "Which tag is used for the largest heading?",
+            "options": [
+                "<h6>",
+                "<heading>",
+                "<h1>",
+                "<head>"
+            ],
+            "answer": 2
+        },
+        {
+            "question": "Which tag creates a hyperlink?",
+            "options": [
+                "<link>",
+                "<a>",
+                "<href>",
+                "<url>"
+            ],
+            "answer": 1
+        },
+        {
+            "question": "Which tag creates a form?",
+            "options": [
+                "<input>",
+                "<form>",
+                "<field>",
+                "<data>"
+            ],
+            "answer": 1
+        },
+        {
+            "question": "Which element is used for user input?",
+            "options": [
+                "<input>",
+                "<data>",
+                "<user>",
+                "<value>"
+            ],
+            "answer": 0
+        }
+    ],
+
+
+    "CSS": [
+        {
+            "question": "What does CSS stand for?",
+            "options": [
+                "Computer Style Sheets",
+                "Cascading Style Sheets",
+                "Creative Style System",
+                "Colorful Style Sheets"
+            ],
+            "answer": 1
+        },
+        {
+            "question": "Which property changes text color?",
+            "options": [
+                "font-color",
+                "text-color",
+                "color",
+                "foreground"
+            ],
+            "answer": 2
+        },
+        {
+            "question": "Which property changes the background color?",
+            "options": [
+                "background-color",
+                "color-background",
+                "bgcolor",
+                "background"
+            ],
+            "answer": 0
+        },
+        {
+            "question": "Which CSS property controls the size of text?",
+            "options": [
+                "text-size",
+                "font-size",
+                "size",
+                "font"
+            ],
+            "answer": 1
+        },
+        {
+            "question": "Which layout system is used in this project for responsive grids?",
+            "options": [
+                "Flexbox",
+                "Grid",
+                "Float",
+                "Table"
+            ],
+            "answer": 1
+        }
+    ],
+
+
+    "Java": [
+        {
+            "question": "Which keyword is used to create a class in Java?",
+            "options": [
+                "object",
+                "class",
+                "struct",
+                "define"
+            ],
+            "answer": 1
+        },
+        {
+            "question": "Which method is the entry point of a Java program?",
+            "options": [
+                "start()",
+                "run()",
+                "main()",
+                "execute()"
+            ],
+            "answer": 2
+        },
+        {
+            "question": "Which keyword is used for inheritance?",
+            "options": [
+                "inherits",
+                "extends",
+                "implements",
+                "superclass"
+            ],
+            "answer": 1
+        },
+        {
+            "question": "Which keyword is used to create an object?",
+            "options": [
+                "object",
+                "create",
+                "new",
+                "instance"
+            ],
+            "answer": 2
+        },
+        {
+            "question": "Which concept allows the same method name with different parameters?",
+            "options": [
+                "Overriding",
+                "Overloading",
+                "Inheritance",
+                "Abstraction"
+            ],
+            "answer": 1
+        }
+    ],
+
+
+    "Python": [
+        {
+            "question": "Which keyword defines a function in Python?",
+            "options": [
+                "function",
+                "define",
+                "def",
+                "fun"
+            ],
+            "answer": 2
+        },
+        {
+            "question": "Which data type stores multiple ordered values?",
+            "options": [
+                "List",
+                "Integer",
+                "Boolean",
+                "Float"
+            ],
+            "answer": 0
+        },
+        {
+            "question": "Which symbol is used for comments in Python?",
+            "options": [
+                "//",
+                "#",
+                "/*",
+                "<!--"
+            ],
+            "answer": 1
+        },
+        {
+            "question": "Which function returns the length of an object?",
+            "options": [
+                "length()",
+                "size()",
+                "len()",
+                "count()"
+            ],
+            "answer": 2
+        },
+        {
+            "question": "Which keyword is used for a loop over a sequence?",
+            "options": [
+                "for",
+                "loop",
+                "repeat",
+                "foreach"
+            ],
+            "answer": 0
+        }
+    ],
+
+
+    "DSA": [
+        {
+            "question": "Which data structure follows FIFO?",
+            "options": [
+                "Stack",
+                "Queue",
+                "Tree",
+                "Graph"
+            ],
+            "answer": 1
+        },
+        {
+            "question": "Which data structure follows LIFO?",
+            "options": [
+                "Queue",
+                "Stack",
+                "Array",
+                "Graph"
+            ],
+            "answer": 1
+        },
+        {
+            "question": "Which algorithm repeatedly divides the search space into half?",
+            "options": [
+                "Linear Search",
+                "Binary Search",
+                "Bubble Sort",
+                "Selection Sort"
+            ],
+            "answer": 1
+        },
+        {
+            "question": "Which sorting algorithm repeatedly swaps adjacent elements?",
+            "options": [
+                "Merge Sort",
+                "Quick Sort",
+                "Bubble Sort",
+                "Binary Sort"
+            ],
+            "answer": 2
+        },
+        {
+            "question": "Which data structure uses nodes connected by links?",
+            "options": [
+                "Array",
+                "Linked List",
+                "String",
+                "Matrix"
+            ],
+            "answer": 1
+        }
+    ]
+}
