@@ -4,13 +4,13 @@ import { api } from "../api.js";
 import ScoreBox from "../components/ScoreBox.jsx";
 
 export default function Scorecard() {
-  const { id } = useParams(); // from the URL /scorecard/:id
+  const { id } = useParams();  
   const navigate = useNavigate();
 
   const [attempt, setAttempt] = useState(null);
   const [error, setError] = useState("");
 
-  // API call: GET /api/quiz/history/:id (the server only allows the owner or an admin)
+   
   useEffect(() => {
     api("/quiz/history/" + id)
       .then((data) => setAttempt(data.attempt))

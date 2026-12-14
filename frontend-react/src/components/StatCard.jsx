@@ -1,5 +1,4 @@
-// One box on the dashboard (coins, rank, quizzes played, total time).
-// Everything it shows comes from props.
+ 
 export default function StatCard({ icon, iconClass, label, value }) {
   return (
     <div className="stat-box">

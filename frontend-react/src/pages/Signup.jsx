@@ -6,7 +6,7 @@ export default function Signup() {
   const { user, signup } = useContext(AuthContext);
   const navigate = useNavigate();
 
-  // one state variable for every input = controlled form
+   
   const [username, setUsername] = useState("");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -23,7 +23,7 @@ export default function Signup() {
     event.preventDefault();
     setError("");
 
-    // quick checks for a friendly message (the server checks everything again)
+     
     if (username.trim() === "") {
       setError("❌ Please enter a username.");
       return;
@@ -39,7 +39,7 @@ export default function Signup() {
 
     setBusy(true);
     try {
-      await signup(username.trim(), email.trim(), password); // the server also logs us in (cookie)
+      await signup(username.trim(), email.trim(), password);  
       navigate("/dashboard");
     } catch (err) {
       setError("⚠️ " + err.message);

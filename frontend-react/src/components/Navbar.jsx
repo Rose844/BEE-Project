@@ -4,7 +4,7 @@ import { AuthContext } from "../context/AuthContext.jsx";
 import Avatar from "./Avatar.jsx";
 
 export default function Navbar() {
-  // The Navbar reads the user straight from Context - nobody had to pass it down.
+   
   const { user, logout } = useContext(AuthContext);
   const navigate = useNavigate();
 
@@ -24,6 +24,7 @@ export default function Navbar() {
         {/* pages that are now React pages (NavLink adds the "active" class by itself) */}
         <NavLink to="/dashboard">🏠 Dashboard</NavLink>
         <NavLink to="/rooms">🎮 Rooms</NavLink>
+        
 
         {/* pages that are still your original HTML pages (normal links, full page load) */}
         <a href="/html/leaderboard.html">🏆 Leaderboard</a>

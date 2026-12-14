@@ -1,5 +1,4 @@
-// The 6 quiz rooms. "name" MUST be exactly the topic name the backend knows
-// (backend/config/constants.js -> TOPICS), because it is sent to POST /api/quiz/start.
+ 
 const rooms = [
   { name: "JavaScript", title: "JavaScript", icon: "JS", bgClass: "js-bg", difficulty: "medium",
     description: "Variables, functions, arrays, objects, DOM and more.", questions: 10, minutes: 5 },

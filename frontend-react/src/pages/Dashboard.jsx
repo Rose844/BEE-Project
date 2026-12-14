@@ -9,16 +9,16 @@ export default function Dashboard() {
   const { user } = useContext(AuthContext);
   const navigate = useNavigate();
 
-  const [profile, setProfile] = useState(null); // { user, rank } from the server
-  const [attempts, setAttempts] = useState([]); // my last quizzes
+  const [profile, setProfile] = useState(null); 
+  const [attempts, setAttempts] = useState([]); 
   const [error, setError] = useState("");
 
-  // API calls: run once when the dashboard opens
+   
   useEffect(() => {
     async function loadData() {
       try {
-        const profileData = await api("/users/profile");   // my stats + global rank
-        const historyData = await api("/quiz/history?limit=5"); // my 5 latest attempts
+        const profileData = await api("/users/profile");   
+        const historyData = await api("/quiz/history?limit=5");  
         setProfile(profileData);
         setAttempts(historyData.attempts);
       } catch (err) {
@@ -27,8 +27,7 @@ export default function Dashboard() {
     }
     loadData();
   }, []);
-
-  // until the server answers we show the user we already have from Context
+  
   const stats = profile ? profile.user : user;
 
   return (

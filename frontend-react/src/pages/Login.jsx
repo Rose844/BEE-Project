@@ -5,22 +5,20 @@ import { AuthContext } from "../context/AuthContext.jsx";
 export default function Login() {
   const { user, login } = useContext(AuthContext);
   const navigate = useNavigate();
-
-  // Controlled inputs: React state is the "single source of truth" for what is typed
+  
   const [identifier, setIdentifier] = useState("");
   const [password, setPassword] = useState("");
   const [showPassword, setShowPassword] = useState(false);
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
 
-  // already logged in? go straight to the dashboard
+   
   if (user) {
     return <Navigate to="/dashboard" replace />;
   }
-
-  // Event handling: runs when the form is submitted
+ 
   async function handleSubmit(event) {
-    event.preventDefault(); // stop the browser from reloading the page
+    event.preventDefault();  
     setError("");
     setBusy(true);
 

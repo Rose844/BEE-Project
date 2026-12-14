@@ -1,4 +1,4 @@
-// One quiz room card. All the room details arrive as props from the Rooms page.
+ 
 export default function RoomCard({ title, icon, bgClass, difficulty, description, questions, minutes, onStart }) {
   return (
     <div className="quiz-card">

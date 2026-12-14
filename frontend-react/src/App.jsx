@@ -7,7 +7,7 @@ import Rooms from "./pages/Rooms.jsx";
 import QuizRoom from "./pages/QuizRoom.jsx";
 import Scorecard from "./pages/Scorecard.jsx";
 
-// One URL -> one page component (React Router DOM)
+ 
 export default function App() {
   return (
     <Routes>

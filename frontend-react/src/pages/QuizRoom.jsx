@@ -5,28 +5,25 @@ import { api } from "../api.js";
 import Timer from "../components/Timer.jsx";
 import ScoreBox from "../components/ScoreBox.jsx";
 
-// The game itself. The flow is the same as your old quiz.js:
-//   POST /api/quiz/start   -> questions (without answers)
-//   POST /api/quiz/answer  -> the SERVER says right/wrong
-//   POST /api/quiz/submit  -> the SERVER calculates and saves the final score
+ 
 export default function QuizRoom() {
-  const { topic } = useParams(); // from the URL /rooms/:topic
+  const { topic } = useParams();  
   const navigate = useNavigate();
   const { user, refreshUser } = useContext(AuthContext);
 
   const [quizId, setQuizId] = useState(null);
   const [questions, setQuestions] = useState([]);
-  const [current, setCurrent] = useState(0);        // index of the question on screen
-  const [score, setScore] = useState(0);            // points of THIS quiz
-  const [coins, setCoins] = useState(user.totalScore); // my coin wallet: old total + points won now
-  const [answers, setAnswers] = useState([]);       // one entry per answered question
-  const [selected, setSelected] = useState("");     // the option I clicked
-  const [result, setResult] = useState(null);       // server reply for the current question
+  const [current, setCurrent] = useState(0);         
+  const [score, setScore] = useState(0);            
+  const [coins, setCoins] = useState(user.totalScore); 
+  const [answers, setAnswers] = useState([]);        
+  const [selected, setSelected] = useState("");      
+  const [result, setResult] = useState(null);       
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState("");
 
-  // API call: start the quiz when the room opens
+   
   useEffect(() => {
     loadQuiz();
   }, [topic]);
@@ -50,10 +47,10 @@ export default function QuizRoom() {
     setLoading(false);
   }
 
-  // Event handling: the player clicks an option
+   
   async function handleAnswer(option) {
     if (selected !== "") {
-      return; // already answered this question
+      return;  
     }
     setSelected(option);
 
@@ -71,7 +68,7 @@ export default function QuizRoom() {
       }
     } catch (err) {
       setError(err.message);
-      setSelected(""); // let the player try again
+      setSelected("");  
     }
   }
 
@@ -85,11 +82,11 @@ export default function QuizRoom() {
       return;
     }
 
-    // last question: ask the server to calculate and save the final score
+     
     setSaving(true);
     try {
       const data = await api("/quiz/submit", { method: "POST", body: { quizId: quizId } });
-      await refreshUser(); // update the coins stored in Context
+      await refreshUser();  
       navigate("/scorecard/" + data.attempt.id);
     } catch (err) {
       setError("Could not save your result: " + err.message);
@@ -97,7 +94,7 @@ export default function QuizRoom() {
     }
   }
 
-  // ---------- what to show ----------
+  
   if (loading) {
     return <p className="page-message">Loading questions...</p>;
   }
@@ -119,7 +116,7 @@ export default function QuizRoom() {
   const question = questions[current];
   const progress = ((current + 1) / questions.length) * 100;
 
-  // decides the colour of one option button
+  
   function optionClass(option) {
     let name = "option";
     if (result) {
